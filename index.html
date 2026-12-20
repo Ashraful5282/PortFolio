@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Ashraful Islam | Data Analyst Portfolio</title>
+    <meta name="description"
+        content="Portfolio of MD Ashraful Islam, a data analyst working with SQL, Python, Pandas and Power BI. See projects, skills, education and certificates.">
+    <meta property="og:title" content="MD Ashraful Islam | Data Analyst Portfolio">
+    <meta property="og:description"
+        content="Data analysis projects, skills, education and certificates of MD Ashraful Islam.">
+    <meta property="og:type" content="website">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header class="profile container">
+
+        <!-- Theme -->
+        <button type="button" class="change-theme" id="theme-button" aria-label="Switch to dark theme">
+            <i class="ri-moon-line" aria-hidden="true"></i>
+        </button>
+
+        <div class="profile__container grid">
+            <div class="profile__data">
+                <div class="profile__border">
+                    <div class="profile__perfil">
+                        <img src="Assests/My_img.png" alt="Portrait of MD Ashraful Islam">
+                    </div>
+                </div>
+                <h1 class="profile__name">MD Ashraful Islam</h1>
+                <h2 class="profile__profession"> Junior Data Analyst</h2>
+
+                <!-- Edit this summary so it sounds like you -->
+                <p class="profile__about">
+                    Turning raw data into clear answers with SQL, Python, Pandas, and Power BI. B.Sc. in Computer
+                    Science & Engineering.
+                </p>
+
+                <div class="profile__social">
+                    <a href="https://www.facebook.com/md.ash.raf.978573/" target="_blank" rel="noopener noreferrer"
+                        class="profile__social-link" aria-label="Facebook">
+                        <i class="ri-facebook-line" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.instagram.com/ashr_a.f/" target="_blank" rel="noopener noreferrer"
+                        class="profile__social-link" aria-label="Instagram">
+                        <i class="ri-instagram-line" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://github.com/Ashraful5282" target="_blank" rel="noopener noreferrer"
+                        class="profile__social-link" aria-label="GitHub">
+                        <i class="ri-github-line" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ashraful-islam-36aa0b320/" target="_blank"
+                        rel="noopener noreferrer" class="profile__social-link" aria-label="LinkedIn">
+                        <i class="ri-linkedin-line" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="profile__info grid">
+                <div class="profile__info-group">
+                    <h3 class="profile__info-number">1</h3>
+                    <p class="profile__info-description">Year of <br> Work</p>
+                </div>
+                <div class="profile__info-group">
+                    <h3 class="profile__info-number">6</h3>
+                    <p class="profile__info-description">Projects <br> Completed</p>
+                </div>
+            </div>
+
+            <div class="profile__buttons">
+                <!-- Tip: rename the PDF to something like Ashraful-Islam-CV.pdf (no spaces), then update this link -->
+                <a download="" href="Assests/1.RESUME OF Md Ashraful Islam.pdf" class="button">
+                    Download My CV
+                    <i class="ri-download-line" aria-hidden="true"></i>
+                </a>
+                <div class="profile__buttons-small">
+                    <a href="https://api.whatsapp.com/send?phone=+8801626047054&text=Hello%2C%20more%20information%21"
+                        target="_blank" rel="noopener noreferrer" class="button buttons__small button__gray"
+                        aria-label="Message on WhatsApp">
+                        <i class="ri-whatsapp-fill" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:ashrafulislam5282@gmail.com" class="button buttons__small button__gray"
+                        aria-label="Send an email">
+                        <i class="ri-mail-fill" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="filters container">
+            <div class="filters__content">
+                <button type="button" class="filters__button filter-tab-active" data-target="#projects">
+                    Projects
+                </button>
+                <button type="button" class="filters__button" data-target="#skills">
+                    Skills
+                </button>
+                <button type="button" class="filters__button" data-target="#education">
+                    Education
+                </button>
+                <button type="button" class="filters__button" data-target="#certificates">
+                    Certificates
+                </button>
+            </div>
+
+            <div class="filters__sections">
+
+                <!--
+                    PROJECTS
+                    For each project: replace the description with the question you asked and one finding
+                    (for example "70% of churn came from month-to-month customers"),
+                    and replace href="#" with your GitHub / notebook / dashboard link.
+                    Links that are still "#" are hidden automatically by main.js.
+                -->
+                <div class="project__content grid filters__active" data-content id="projects">
+                    <article class="projects__card">
+                        <img src="Assests/Real-Estate.jpg" alt="Cover image for the Gurgaon real estate analysis"
+                            class="Projects__img" loading="lazy" decoding="async">
+                        <div class="projects__modal">
+                            <div>
+                                <span class="projects__subtitle">Gurgaon Real Estate Dataset of 2024</span>
+                                <h3 class="projects__title">Real Estate</h3>
+                                <p class="projects__text">Exploring what drives property prices in the 2024 Gurgaon
+                                    market.</p>
+                                <a href="https://github.com/Ashraful5282/Gurgaon-Real-Estate-Analysis-2024-"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="projects__button button button__small" aria-label="Open Real Estate project">
+                                    <i class="ri-link" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projects__card">
+                        <img src="Assests/sales performance analysis.jpg"
+                            alt="Cover image for the sales performance analysis" class="Projects__img" loading="lazy"
+                            decoding="async">
+                        <div class="projects__modal">
+                            <div>
+                                <span class="projects__subtitle">Coffee Shop Sales Analysis</span>
+                                <h3 class="projects__title">About sales</h3>
+                                <p class="projects__text">performed sales calculations, and build an interactive
+                                    dashboard</p>
+                                <a href="https://github.com/Ashraful5282/Coffee-Shop-Sales-Analysis--From-Raw-Data-Cleaning-to-Interactive-Business-Dashboard"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="projects__button button button__small" aria-label="Open Sales project">
+                                    <i class="ri-link" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projects__card">
+                        <img src="Assests/Customer Churn Analysis.jpg" alt="Cover image for the customer churn analysis"
+                            class="Projects__img" loading="lazy" decoding="async">
+                        <div class="projects__modal">
+                            <div>
+                                <span class="projects__subtitle">Customer Churn Analysis</span>
+                                <h3 class="projects__title">Customer relation</h3>
+                                <p class="projects__text">Finding which customers leave and what they have in common.
+                                </p>
+                                <a href="#" target="_blank" rel="noopener noreferrer"
+                                    class="projects__button button button__small"
+                                    aria-label="Open Customer Churn project">
+                                    <i class="ri-link" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projects__card">
+                        <img src="Assests/Marketing campaign analysis.jpg"
+                            alt="Cover image for the marketing campaign analysis" class="Projects__img" loading="lazy"
+                            decoding="async">
+                        <div class="projects__modal">
+                            <div>
+                                <span class="projects__subtitle">Marketing campaign analysis</span>
+                                <h3 class="projects__title">Marketing campaign</h3>
+                                <p class="projects__text">Measuring how well each marketing campaign performed.</p>
+                                <a href="#" target="_blank" rel="noopener noreferrer"
+                                    class="projects__button button button__small"
+                                    aria-label="Open Marketing Campaign project">
+                                    <i class="ri-link" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projects__card">
+                        <img src="Assests/E-Commerce Customer Analysis.jpg"
+                            alt="Cover image for the e-commerce customer analysis" class="Projects__img" loading="lazy"
+                            decoding="async">
+                        <div class="projects__modal">
+                            <div>
+                                <span class="projects__subtitle">E-commerce customer analysis</span>
+                                <h3 class="projects__title">E-commerce</h3>
+                                <p class="projects__text">Understanding how e-commerce customers behave and how they
+                                    group together.</p>
+                                <a href="#" target="_blank" rel="noopener noreferrer"
+                                    class="projects__button button button__small" aria-label="Open E-commerce project">
+                                    <i class="ri-link" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projects__card">
+                        <img src="Assests/Employee Attrition Analysis.jpg"
+                            alt="Cover image for the employee attrition analysis" class="Projects__img" loading="lazy"
+                            decoding="async">
+                        <div class="projects__modal">
+                            <div>
+                                <span class="projects__subtitle">Employee Attrition analysis</span>
+                                <h3 class="projects__title">Employee Relation</h3>
+                                <p class="projects__text">Looking at why employees leave and which factors matter most.
+                                </p>
+                                <a href="#" target="_blank" rel="noopener noreferrer"
+                                    class="projects__button button button__small"
+                                    aria-label="Open Employee Attrition project">
+                                    <i class="ri-link" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- SKILLS -->
+                <div class="skills__content grid" data-content id="skills">
+                    <div class="skills__area">
+                        <h3 class="skills__title">Technical skills</h3>
+                        <div class="skills__box">
+                            <div class="skills__group">
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Data Analysis</h4>
+                                        <span class="skills__level">Excel, SQL, Python</span>
+                                    </div>
+                                </div>
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Data Manipulation</h4>
+                                        <span class="skills__level">Pandas</span>
+                                    </div>
+                                </div>
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Data Visualization</h4>
+                                        <span class="skills__level">Power BI, Tableau, Seaborn, Matplotlib</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="skills__group">
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Microsoft Office</h4>
+                                        <span class="skills__level">Word, Excel, PowerPoint</span>
+                                    </div>
+                                </div>
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Version Control</h4>
+                                        <span class="skills__level">Git &amp; GitHub</span>
+                                    </div>
+                                </div>
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Basic Web Development</h4>
+                                        <span class="skills__level">HTML, CSS, JavaScript</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills__area">
+                        <h3 class="skills__title">Soft skills</h3>
+                        <div class="skills__box">
+                            <div class="skills__group">
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Languages</h4>
+                                        <span class="skills__level">Bangla (Native), English (Intermediate)</span>
+                                    </div>
+                                </div>
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Leadership</h4>
+                                        <span class="skills__level">Team leadership</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="skills__group">
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Focus</h4>
+                                        <span class="skills__level">Deep, distraction-free work</span>
+                                    </div>
+                                </div>
+                                <div class="skills__data">
+                                    <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                    <div>
+                                        <h4 class="skills__name">Time Management</h4>
+                                        <span class="skills__level">Planning and meeting deadlines</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EDUCATION -->
+                <div class="education__content" data-content id="education">
+                    <div class="timeline">
+                        <article class="timeline__item">
+                            <i class="ri-graduation-cap-line timeline__icon" aria-hidden="true"></i>
+                            <div class="timeline__body">
+                                <span class="timeline__date">2021 - 2026</span>
+                                <h3 class="timeline__title">Bachelor of Science in Computer Science and Engineering</h3>
+                                <p class="timeline__place">Dhaka International University</p>
+                                <p class="timeline__text">CGPA: 3.53 / 4.00</p>
+                                <p class="timeline__text">
+                                    Thesis: A Study on Voice Authenticity: Human Speech vs AI-Generated Speech.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline__item">
+                            <i class="ri-graduation-cap-line timeline__icon" aria-hidden="true"></i>
+                            <div class="timeline__body">
+                                <span class="timeline__date">2020</span>
+                                <h3 class="timeline__title">Higher Secondary Certificate (HSC)</h3>
+                                <p class="timeline__place">Kurmitola High School &amp; College</p>
+                                <p class="timeline__text">GPA: 4.25 / 5.00. Group: Science</p>
+                            </div>
+                        </article>
+
+                        <article class="timeline__item">
+                            <i class="ri-graduation-cap-line timeline__icon" aria-hidden="true"></i>
+                            <div class="timeline__body">
+                                <span class="timeline__date">2018</span>
+                                <h3 class="timeline__title">Secondary School Certificate (SSC)</h3>
+                                <p class="timeline__place">Kurmitola High School &amp; College</p>
+                                <p class="timeline__text">GPA: 4.33 / 5.00. Group: Science</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- CERTIFICATES & ONLINE COURSES (replace href="#" with your certificate link) -->
+                <div class="certificates__content grid" data-content id="certificates">
+                    <article class="certificate__card">
+                        <i class="ri-award-line certificate__icon" aria-hidden="true"></i>
+                        <div>
+                            <h3 class="certificate__title">Ultimate Job-Ready AI-Powered Data Analytics Course</h3>
+                            <p class="certificate__issuer">CodeWithHarry</p>
+                            <span class="certificate__date">Issued 07 Dec 2025</span>
+                        </div>
+                        <a href="Certificates/codewithharry-data-analytics.pdf" target="_blank"
+                            rel="noopener noreferrer" class="certificate__link button button__small"
+                            aria-label="View certificate">
+                            <i class="ri-external-link-line" aria-hidden="true"></i>
+                        </a>
+                    </article>
+
+                    <article class="certificate__card">
+                        <i class="ri-award-line certificate__icon" aria-hidden="true"></i>
+                        <div>
+                            <h3 class="certificate__title">Deep Focus: Study &amp; Work Session Protocol</h3>
+                            <p class="certificate__issuer">Ononno</p>
+                            <span class="certificate__date">Issued 03 Sep 2026</span>
+                        </div>
+                        <a href="Certificates/ononno-deep-focus.pdf" target="_blank" rel="noopener noreferrer"
+                            class="certificate__link button button__small" aria-label="View certificate">
+                            <i class="ri-external-link-line" aria-hidden="true"></i>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact container" id="contact">
+            <h2 class="contact__title">Get in touch</h2>
+            <p class="contact__text">
+                I am happy to talk about data projects and analyst roles. Email is the quickest way to reach me.
+            </p>
+            <div class="contact__links">
+                <a href="mailto:ashrafulislam5282@gmail.com" class="button">
+                    <i class="ri-mail-line" aria-hidden="true"></i>
+                    ashrafulislam5282@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/ashraful-islam-36aa0b320/" target="_blank"
+                    rel="noopener noreferrer" class="button button__gray">
+                    <i class="ri-linkedin-fill" aria-hidden="true"></i>
+                    LinkedIn
+                </a>
+                <a href="https://github.com/Ashraful5282" target="_blank" rel="noopener noreferrer"
+                    class="button button__gray">
+                    <i class="ri-github-fill" aria-hidden="true"></i>
+                    GitHub
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <span class="footer__copy">
+            &#169; 2026 MD Ashraful Islam. All rights reserved.
+        </span>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
