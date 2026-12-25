@@ -1,4 +1,4 @@
-# Hi, I'm MD. Ashraful Islam 👋
+# Hi, I'm MD. Ashraful Islam 
 
 **Aspiring Data Analyst | SQL · Python · Excel · Power BI · Tableau**
 
@@ -8,9 +8,6 @@ I'm a Computer Science and Engineering graduate based in Bangladesh. I build end
 
 - 🎓 BSc in Computer Science and Engineering
 - 📊 Focused on business analytics, customer segmentation, and data visualization
-- 🛠️ Building portfolio projects using SQL Server, Python, Excel, and Power BI
-- 🌱 Currently strengthening my SQL, DAX, and statistical analysis skills
-- 💼 Open to Junior Data Analyst and Data Analyst internship opportunities
 
 ## Tools & Skills
 
